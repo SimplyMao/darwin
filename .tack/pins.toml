@@ -1,0 +1,37 @@
+[shorturls]
+gh = "github:{path}"
+
+[all_follow]
+nixpkgs = "nixpkgs"
+
+[inputs]
+
+[inputs.nixpkgs]
+url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
+
+[inputs.nix-darwin]
+url = "gh:nix-darwin/nix-darwin/master"
+
+[inputs.wrapper-modules]
+url = "gh:nix-community/nix-wrapper-modules"
+
+[inputs.nix-homebrew]
+url = "gh:zhaofengli/nix-homebrew"
+
+[inputs.homebrew-core]
+url = "gh:homebrew/homebrew-core"
+type = "fetch"
+
+[inputs.homebrew-cask]
+url = "gh:homebrew/homebrew-cask"
+type = "fetch"
+
+[inputs.helium]
+url = "gh:schembriaiden/helium-browser-nix-flake"
+
+[inputs.nib]
+url = "gh:manic-systems/nib"
+type = "fetch"
+
+[inputs.nvf]
+url = "gh:NotAShelf/nvf"
